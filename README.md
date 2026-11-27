@@ -18,11 +18,8 @@ Graded on the kit's dev window (real harness, `grade-local`, two runs byte-ident
 node --experimental-strip-types main.ts
 ```
 
-Offline dev-window backtest (kit directory as the argument):
-
-```sh
-node --experimental-strip-types tools/backtest.ts /path/to/kit
-```
+The replay harness and the sweep tooling used to tune the parameters live in the kit, not in this
+repository: the shipped tree is `main.ts`, `strategy.ts` and the vendored `vendor/agentfun-bot.ts`.
 
 ---
 
